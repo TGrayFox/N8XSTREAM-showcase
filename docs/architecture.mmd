@@ -1,0 +1,6 @@
+flowchart LR
+  WEB["Web client"] --> API["FastAPI routes"]
+  NATIVE["Native client sources — acceptance pending"] -.-> API
+  API --> SVC["Services and repositories"]
+  SVC --> DB["SQLite catalog"]
+  SCAN["Media indexing"] --> DB

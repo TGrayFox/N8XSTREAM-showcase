@@ -1,0 +1,14 @@
+{
+  "name": "N8XSTREAM-showcase",
+  "description": "Engineering showcase of N8XSTREAM: a private media-library server, local client integration and documented API/client boundaries.",
+  "topics": [
+    "python",
+    "fastapi",
+    "sqlalchemy",
+    "sqlite",
+    "javascript",
+    "media-library",
+    "software-architecture"
+  ],
+  "homepage": "https://ekn8xt.com"
+}
